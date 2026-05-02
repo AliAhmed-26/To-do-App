@@ -1,0 +1,69 @@
+@media (max-width: 459px) {
+  
+  div.main-div {
+    margin: auto -12px;
+  
+  }
+  .all,
+  .completed,
+  .pending,
+  .clear {
+    font-size: 15px;
+    padding: 7px 11px;
+
+  }
+}
+
+@media (max-width: 381px) {
+
+  .filter-buttons {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .all-buttons-for-flex {
+    flex-direction: column;
+    width: 100%;
+    gap: 8px;
+  }
+
+  .all,
+  .completed,
+  .pending,
+  .clear {
+    width: 100%;
+
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .clear-div {
+    width: 100%;
+    flex-direction: column;
+    /* display: flex; */
+  }
+
+  .cross-button {
+
+    margin-left: 1px;
+  }
+
+  .for-input-and-plus-btn {
+    /* display: flex; */
+    flex-direction: column;
+
+  }
+
+  .plus-btn {
+    width: 100%;
+    margin: auto;
+    padding: 10px;
+    height: 42px;
+    margin-top: 6px;
+
+  }
+
+  .input_with-placeholder {
+    width: 100%;
+  }
+}
