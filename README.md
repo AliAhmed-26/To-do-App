@@ -34,7 +34,7 @@ A simple and responsive todo list application built using **HTML, CSS and JS**. 
 
 ## 📸 Sample Screenshot
 
-![Todo App UI](./sample.png)
+![Todo App UI](./sample_screen_shot.png)
 
 ---
 
@@ -43,7 +43,6 @@ A simple and responsive todo list application built using **HTML, CSS and JS**. 
 🔗 https://visionary-zabaione-700efa.netlify.app/
 
 ---
-
 
 ## Challenges faced
 
